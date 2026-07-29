@@ -1,4 +1,5 @@
 # AI-Assisted Software Engineering Playbook
+> Prácticas de ingeniería donde la IA amplifica el trabajo del ingeniero sin reemplazar el criterio técnico.
 
 > **Engineering-first practices for building reliable software with AI as a collaborator, not the decision maker.**
 >
