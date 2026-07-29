@@ -1,0 +1,13 @@
+{
+  "name": "ai-assisted-software-engineering-playbook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Playbook operativo para ingeniería de software asistida por IA.",
+  "scripts": {
+    "test": "node scripts/validate-docs.js",
+    "validate": "node scripts/validate-docs.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
