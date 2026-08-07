@@ -2,6 +2,10 @@
 
 El flujo separa responsabilidades sin convertirlas en fases rígidas. Los ciclos pueden solaparse y repetirse, pero cada uno responde una pregunta diferente.
 
+## Capítulos
+
+- [Algoritmos, automatizaciones y agentes](responsibility-allocation.md): cómo asignar cada responsabilidad al mecanismo más simple y confiable.
+
 ## Engineering Cycle
 
 **Pregunta:** ¿Estamos construyendo la solución correcta?
@@ -44,4 +48,3 @@ En los tres ciclos, el equipo conserva la responsabilidad sobre:
 - revisión y validación;
 - consecuencias operativas;
 - mantenimiento y evolución.
-

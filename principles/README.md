@@ -26,3 +26,12 @@ Quien produce un resultado —persona o IA— no debe ser el único mecanismo qu
 
 La velocidad inicial no compensa un sistema difícil de operar o cambiar. Mantenibilidad, observabilidad, documentación y reversibilidad forman parte de la calidad.
 
+## Simplest reliable mechanism
+
+Cada responsabilidad debe implementarse con el mecanismo más simple y confiable que satisfaga el requisito: algoritmos para reglas deterministas, automatizaciones para coordinar procesos y agentes para tareas delimitadas que requieren interpretación o razonamiento.
+
+La arquitectura decide dónde aporta valor la IA y mantiene explícitos sus límites. Consulta [Algoritmos, automatizaciones y agentes](../playbook/responsibility-allocation.md).
+
+## Domain responsibility over technical capability
+
+Un agente representa una responsabilidad del dominio, no una tecnología. Sus límites, permisos y criterios de éxito deben derivarse del proceso que sirve y no de las herramientas que puede utilizar.

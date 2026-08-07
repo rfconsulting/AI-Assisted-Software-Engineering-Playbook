@@ -9,6 +9,6 @@ Patrones iniciales por documentar:
 - **Adversarial review:** buscar fallos y supuestos, no confirmar la primera respuesta.
 - **Small verified increments:** implementar cambios pequeños con validación inmediata.
 - **Decision traceability:** conectar propuestas, evidencia y decisiones humanas.
+- **Responsibility-driven agent:** delimitar cada agente por una responsabilidad del dominio, con entradas, permisos, salidas y escalamiento explícitos.
 
 Cada patrón incluirá contexto, problema, práctica, evidencia esperada y límites de aplicación.
-

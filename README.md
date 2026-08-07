@@ -1,5 +1,4 @@
 # AI-Assisted Software Engineering Playbook
-> Prácticas de ingeniería donde la IA amplifica el trabajo del ingeniero sin reemplazar el criterio técnico.
 
 > **Engineering-first practices for building reliable software with AI as a collaborator, not the decision maker.**
 >
@@ -23,10 +22,11 @@ Si quieres aplicar el playbook en un proyecto:
 
 1. Lee la [introducción y filosofía](INTRODUCCION.md).
 2. Recorre la [metodología operativa](METODOLOGIA.md), con entradas, actividades, entregables y criterios de salida.
-3. Comienza con el [brief del proyecto](plantillas/BRIEF_PROYECTO.md).
-4. Registra decisiones mediante [ADR](plantillas/ADR.md).
-5. Prepara una entrega con el [plan de iteración](plantillas/PLAN_ITERACION.md).
-6. Ejecuta la [auditoría técnica](plantillas/AUDITORIA_TECNICA.md) y el [checklist de despliegue](plantillas/CHECKLIST_DESPLIEGUE.md).
+3. Usa [algoritmos, automatizaciones y agentes](playbook/responsibility-allocation.md) para asignar responsabilidades arquitectónicas.
+4. Comienza con el [brief del proyecto](plantillas/BRIEF_PROYECTO.md).
+5. Registra decisiones mediante [ADR](plantillas/ADR.md).
+6. Prepara una entrega con el [plan de iteración](plantillas/PLAN_ITERACION.md).
+7. Ejecuta la [auditoría técnica](plantillas/AUDITORIA_TECNICA.md) y el [checklist de despliegue](plantillas/CHECKLIST_DESPLIEGUE.md).
 
 ## Engineering First Manifesto
 
@@ -136,6 +136,7 @@ Consulta [`quality-gates/`](quality-gates/README.md) para ver los criterios inic
 | Sección | Propósito |
 | --- | --- |
 | [`playbook/`](playbook/README.md) | Flujo completo y responsabilidades de cada ciclo |
+| [Selección de mecanismos](playbook/responsibility-allocation.md) | Algoritmos, automatizaciones y agentes de IA |
 | [`principles/`](principles/README.md) | Principios que gobiernan las decisiones |
 | [`patterns/`](patterns/README.md) | Prácticas repetibles que han demostrado utilidad |
 | [`quality-gates/`](quality-gates/README.md) | Evidencia necesaria para avanzar con confianza |
