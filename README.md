@@ -169,3 +169,6 @@ Consulta la [guía de contribución](CONTRIBUTING.md). Antes de proponer un camb
 El repositorio se encuentra en desarrollo incremental y no prescribe un lenguaje, proveedor o herramienta de IA. No sustituye una revisión profesional especializada ni autoriza compartir secretos, datos personales o propiedad intelectual con servicios externos.
 
 La licencia está pendiente de una decisión explícita del propietario del repositorio.
+
+
+> La IA puede acelerar la implementación, pero la calidad del software sigue dependiendo de la capacidad del ingeniero para comprender el problema, evaluar alternativas, tomar decisiones fundamentadas y validar los resultados. Este playbook documenta ese proceso de ingeniería.
