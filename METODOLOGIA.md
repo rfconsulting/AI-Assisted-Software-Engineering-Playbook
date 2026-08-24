@@ -33,11 +33,13 @@ Las transiciones entre etapas se evalúan mediante [seis puertas de calidad](qua
 **Actividades:**
 
 - identificar personas y procesos afectados;
+- investigar dispositivos, canales, condiciones de red y contexto físico de uso;
+- identificar necesidades de accesibilidad, uso táctil o con una sola mano;
 - separar síntomas de causas;
 - establecer valor esperado y consecuencias de no actuar;
 - declarar incertidumbres.
 
-**Entregables:** brief, actores, contexto y métricas de resultado.
+**Entregables:** brief, actores, contexto de uso, canales y métricas de resultado.
 
 **Criterio de salida:** existe un problema comprensible y una persona
 responsable de validar el resultado.
@@ -97,11 +99,13 @@ no intentará resolver.
 **Actividades:**
 
 - definir componentes, límites y flujos de datos;
+- definir estrategia mobile-first y progressive enhancement cuando el contexto lo requiera;
+- establecer presupuestos de viewport, peso, JavaScript, rendimiento y resiliencia;
 - evaluar seguridad, privacidad, operación y evolución;
 - comparar alternativas;
 - documentar decisiones relevantes con ADR.
 
-**Entregables:** mapa de arquitectura, ADR, modelo de amenazas y riesgos.
+**Entregables:** mapa de arquitectura, ADR, modelo de amenazas, riesgos y presupuestos de experiencia aplicables.
 
 **Criterio de salida:** las decisiones de alto impacto tienen contexto,
 alternativas, consecuencias y responsable.
@@ -115,6 +119,7 @@ alternativas, consecuencias y responsable.
 - definir permisos y alcance por recurso;
 - establecer gestión de secretos y datos;
 - fijar compatibilidad, rendimiento y disponibilidad;
+- definir dispositivos, viewports, interacciones, accesibilidad y condiciones de red soportadas;
 - acordar estrategia de migración, respaldo y recuperación;
 - definir acciones prohibidas para humanos y agentes.
 
@@ -134,6 +139,7 @@ prueba o monitoreo.
 - definir contratos de entrada y salida;
 - identificar archivos, datos y consumidores afectados;
 - diseñar pruebas antes de implementar;
+- incluir layout, tacto, teclado, tecnología asistiva, red e interrupciones cuando exista canal móvil;
 - acordar plan de reversión.
 
 **Entregables:** plan de iteración, casos de prueba y evaluación de riesgo.
@@ -184,11 +190,13 @@ forma explícita.
 
 - ejecutar pruebas unitarias, integración y flujos críticos;
 - probar permisos positivos y negativos;
+- validar tareas móviles críticas en los viewports, dispositivos y redes acordados;
+- comprobar interacción táctil, teclado, reflujo, formularios y presupuestos de rendimiento;
 - validar migración y reversión;
 - ejecutar análisis estático, dependencias y secretos;
 - obtener aceptación funcional.
 
-**Entregables:** resultados reproducibles y evidencia de aceptación.
+**Entregables:** resultados reproducibles, condiciones de medición y evidencia de aceptación.
 
 **Criterio de salida:** todos los controles acordados pasan o sus excepciones
 están documentadas y aceptadas.

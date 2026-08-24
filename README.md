@@ -24,10 +24,11 @@ Si quieres aplicar el playbook en un proyecto:
 2. Recorre la [metodología operativa](METODOLOGIA.md), con entradas, actividades, entregables y criterios de salida.
 3. Usa [algoritmos, automatizaciones y agentes](playbook/responsibility-allocation.md) para asignar responsabilidades arquitectónicas.
 4. Define [límites de seguridad y confianza](playbook/security/README.md).
-5. Comienza con el [brief del proyecto](plantillas/BRIEF_PROYECTO.md).
-6. Registra decisiones mediante [ADR](plantillas/ADR.md).
-7. Prepara una entrega con el [plan de iteración](plantillas/PLAN_ITERACION.md).
-8. Ejecuta la [auditoría técnica](plantillas/AUDITORIA_TECNICA.md) y el [checklist de despliegue](plantillas/CHECKLIST_DESPLIEGUE.md).
+5. Si el contexto lo requiere, establece las restricciones de [Mobile-First Engineering](playbook/mobile-first.md).
+6. Comienza con el [brief del proyecto](plantillas/BRIEF_PROYECTO.md).
+7. Registra decisiones mediante [ADR](plantillas/ADR.md).
+8. Prepara una entrega con el [plan de iteración](plantillas/PLAN_ITERACION.md).
+9. Ejecuta la [auditoría técnica](plantillas/AUDITORIA_TECNICA.md) y el [checklist de despliegue](plantillas/CHECKLIST_DESPLIEGUE.md).
 
 ## Engineering First Manifesto
 
@@ -139,6 +140,7 @@ Consulta [`quality-gates/`](quality-gates/README.md) para ver los criterios inic
 | [`playbook/`](playbook/README.md) | Flujo completo y responsabilidades de cada ciclo |
 | [Selección de mecanismos](playbook/responsibility-allocation.md) | Algoritmos, automatizaciones y agentes de IA |
 | [Seguridad](playbook/security/README.md) | Zero Trust, secretos, menor privilegio y permisos de agentes |
+| [Mobile-first](playbook/mobile-first.md) | Contexto, arquitectura, rendimiento, accesibilidad y resiliencia móvil |
 | [`principles/`](principles/README.md) | Principios que gobiernan las decisiones |
 | [`patterns/`](patterns/README.md) | Prácticas repetibles que han demostrado utilidad |
 | [`quality-gates/`](quality-gates/README.md) | Evidencia necesaria para avanzar con confianza |

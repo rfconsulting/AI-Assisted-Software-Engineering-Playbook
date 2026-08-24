@@ -42,6 +42,16 @@
 - Compatibilidad:
 - Regresión:
 
+## Experiencia móvil, cuando aplique
+
+- Viewport mínimo y dispositivos:
+- Tareas críticas:
+- Tacto, teclado, foco, zoom y reflujo:
+- Formularios e interrupciones:
+- Red lenta, offline y degradación:
+- Presupuestos de peso, JavaScript y rendimiento:
+- Tecnología asistiva:
+
 ## Estrategia de datos
 
 - ¿Requiere migración?
@@ -55,6 +65,7 @@
 - [ ] Riesgos y datos identificados.
 - [ ] Criterios de aceptación verificables.
 - [ ] Pruebas previstas.
+- [ ] Restricciones mobile-first y presupuestos definidos cuando aplican.
 - [ ] Sin decisiones estructurales pendientes.
 
 ## Resultado

@@ -39,6 +39,16 @@
 - Datos personales o sensibles:
 - Obligaciones legales o contractuales:
 
+## Contexto de uso
+
+- Canales y dispositivos principales:
+- ¿El uso móvil es principal, ocasional o no aplica?:
+- Viewport, navegadores y dispositivos objetivo:
+- Condiciones de red y capacidad del dispositivo:
+- Contexto físico, uso en campo o con una sola mano:
+- Necesidades de accesibilidad:
+- Capacidades móviles necesarias y justificación:
+
 ## Restricciones
 
 - Tecnología:
@@ -46,6 +56,7 @@
 - Compatibilidad:
 - Seguridad y privacidad:
 - Operación:
+- Presupuestos de experiencia y rendimiento:
 
 ## Riesgos y supuestos
 

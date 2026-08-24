@@ -17,6 +17,8 @@ Antes de habilitar un agente se documenta:
 - condiciones de escalamiento humano;
 - revocación, degradación y respuesta a incidentes.
 
+Cuando existe una interfaz móvil, el contrato también define priorización y longitud de respuestas, estados de carga y cancelación, confirmaciones, pérdida de conexión, recuperación y alternativa segura ante indisponibilidad. Consulta [Mobile-First Engineering](../mobile-first.md).
+
 ## Niveles de capacidad
 
 | Nivel | Capacidad | Control mínimo |
@@ -53,4 +55,3 @@ Un agente no debe operar si:
 - un algoritmo o una automatización determinista resuelven la responsabilidad con mayor confiabilidad.
 
 Consulta [Algoritmos, automatizaciones y agentes](../responsibility-allocation.md) para justificar la selección del mecanismo.
-

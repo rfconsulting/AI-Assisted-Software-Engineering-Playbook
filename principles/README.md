@@ -35,3 +35,9 @@ La arquitectura decide dónde aporta valor la IA y mantiene explícitos sus lím
 ## Domain responsibility over technical capability
 
 Un agente representa una responsabilidad del dominio, no una tecnología. Sus límites, permisos y criterios de éxito deben derivarse del proceso que sirve y no de las herramientas que puede utilizar.
+
+## Mobile-first when context requires it
+
+Cuando el contexto incluya dispositivos móviles, la experiencia debe diseñarse primero para las restricciones de pantalla, interacción, red, rendimiento y accesibilidad, y ampliarse progresivamente hacia entornos con mayores capacidades.
+
+Mobile-first es una restricción de ingeniería basada en evidencia de uso, no una preferencia estética ni una técnica aislada de CSS. Consulta [Mobile-First Engineering](../playbook/mobile-first.md).

@@ -30,6 +30,7 @@ Las seis puertas agrupan las trece etapas de la [metodología operativa](../METO
 
 - problema, actores afectados y consecuencias de no actuar;
 - dominio, términos críticos, reglas e incertidumbres conocidas;
+- dispositivos, canales, red, contexto físico y necesidades de accesibilidad;
 - objetivo medible, alcance, fuera de alcance y criterios de aceptación;
 - responsable de negocio y fuentes utilizadas.
 
@@ -65,7 +66,8 @@ Las seis puertas agrupan las trece etapas de la [metodología operativa](../METO
 - modelo de amenazas, clasificación de datos y restricciones regulatorias;
 - matriz de acceso, gestión de secretos y acciones prohibidas;
 - decisión sobre algoritmos, automatizaciones y agentes;
-- estrategia de fallo, degradación, migración y reversión.
+- estrategia de fallo, degradación, migración y reversión;
+- estrategia mobile-first y presupuestos verificables cuando el canal aplique.
 
 **Controles automatizados**
 
@@ -97,6 +99,7 @@ Las seis puertas agrupan las trece etapas de la [metodología operativa](../METO
 - incremento pequeño con contratos de entrada y salida;
 - archivos, sistemas, datos y consumidores afectados;
 - casos de prueba, criterios de aceptación y escenarios negativos;
+- viewport, interacción, accesibilidad, red y rendimiento que deben probarse;
 - permisos de herramientas, datos autorizados y límites para colaboración con IA;
 - plan de despliegue y reversión proporcional al riesgo.
 
@@ -131,7 +134,8 @@ Las seis puertas agrupan las trece etapas de la [metodología operativa](../METO
 - análisis de código, dependencias, configuración y secretos;
 - validación de entradas y autorización en el límite servidor;
 - hallazgos, correcciones y riesgos residuales aceptados;
-- evaluación de salidas, permisos y escalamiento si participa un agente.
+- evaluación de salidas, permisos y escalamiento si participa un agente;
+- evidencia [Mobile Experience Ready](../checklists/mobile-experience-ready.md) cuando aplique.
 
 **Controles automatizados**
 
@@ -153,7 +157,8 @@ Las seis puertas agrupan las trece etapas de la [metodología operativa](../METO
 - pruebas obligatorias fallidas o no reproducibles;
 - secretos expuestos o controles únicamente en el cliente;
 - un agente puede ejecutar acciones sensibles sin permiso explícito, validación o escalamiento;
-- la implementación no corresponde con la especificación aprobada.
+- la implementación no corresponde con la especificación aprobada;
+- una tarea móvil crítica falla, excede presupuestos o depende de una interacción inaccesible.
 
 **Excepciones**
 
@@ -168,6 +173,7 @@ Las seis puertas agrupan las trece etapas de la [metodología operativa](../METO
 - documentación operativa, variables y migraciones actualizadas;
 - pasos de despliegue, smoke tests, rollback y responsables;
 - observabilidad, alertas y umbrales de reversión;
+- métricas de experiencia móvil y segmentación por canal cuando aplique;
 - respaldo o recuperación comprobados cuando existe riesgo sobre datos;
 - comunicación y respuesta a incidentes según impacto.
 
