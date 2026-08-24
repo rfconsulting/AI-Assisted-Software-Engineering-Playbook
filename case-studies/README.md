@@ -16,3 +16,7 @@ Los datos sensibles de proyectos reales deberán anonimizarse o reemplazarse por
 ## Casos en preparación
 
 - [Psicoeducándonos](psicoeducandonos.md): estructura de recopilación pendiente de evidencia autorizada.
+
+## Casos documentados
+
+- [Factura Electrónica](factura-electronica.md): aplicación deliberada del playbook en un dominio fiscal, analizada desde una instantánea pública del repositorio.
