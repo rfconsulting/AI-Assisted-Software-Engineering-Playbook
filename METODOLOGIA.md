@@ -24,6 +24,8 @@ una etapa anterior. Toda devolución debe actualizar los entregables afectados.
 
 La IA no aprueba entregables, acepta riesgos ni autoriza despliegues.
 
+Las transiciones entre etapas se evalúan mediante [seis puertas de calidad](quality-gates/README.md). Los controles de arquitectura y operación se desarrollan en [Security and Trust Boundaries](playbook/security/README.md).
+
 ## 1. Problema de negocio
 
 **Entrada:** necesidad, incidente, oportunidad o hipótesis.

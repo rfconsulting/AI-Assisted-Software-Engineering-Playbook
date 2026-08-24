@@ -13,3 +13,6 @@ Cada caso deberá cubrir:
 
 Los datos sensibles de proyectos reales deberán anonimizarse o reemplazarse por escenarios equivalentes.
 
+## Casos en preparación
+
+- [Psicoeducándonos](psicoeducandonos.md): estructura de recopilación pendiente de evidencia autorizada.

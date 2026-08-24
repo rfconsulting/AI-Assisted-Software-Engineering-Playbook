@@ -5,6 +5,7 @@ El flujo separa responsabilidades sin convertirlas en fases rígidas. Los ciclos
 ## Capítulos
 
 - [Algoritmos, automatizaciones y agentes](responsibility-allocation.md): cómo asignar cada responsabilidad al mecanismo más simple y confiable.
+- [Security and Trust Boundaries](security/README.md): límites Zero Trust, secretos, menor privilegio y permisos de agentes.
 
 ## Engineering Cycle
 
