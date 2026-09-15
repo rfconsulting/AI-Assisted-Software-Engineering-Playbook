@@ -41,3 +41,9 @@ Un agente representa una responsabilidad del dominio, no una tecnología. Sus l�
 Cuando el contexto incluya dispositivos móviles, la experiencia debe diseñarse primero para las restricciones de pantalla, interacción, red, rendimiento y accesibilidad, y ampliarse progresivamente hacia entornos con mayores capacidades.
 
 Mobile-first es una restricción de ingeniería basada en evidencia de uso, no una preferencia estética ni una técnica aislada de CSS. Consulta [Mobile-First Engineering](../playbook/mobile-first.md).
+
+## App shell for persistent application interfaces
+
+Cuando una aplicación comparte navegación y marco visual entre múltiples vistas, se prefiere separar el shell persistente del contenido dinámico. HTML y CSS sostienen la estructura; JavaScript coordina rutas y renderizado; un service worker se incorpora solo si existen requisitos PWA explícitos.
+
+App Shell Architecture es un patrón arquitectónico global, no un sinónimo de pestañas, SPA ni una técnica aislada de frontend. Su adopción debe justificar rendimiento, accesibilidad, estado, caché y complejidad operativa. Consulta [App Shell Architecture](../playbook/app-shell-architecture.md).

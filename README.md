@@ -25,10 +25,11 @@ Si quieres aplicar el playbook en un proyecto:
 3. Usa [algoritmos, automatizaciones y agentes](playbook/responsibility-allocation.md) para asignar responsabilidades arquitectónicas.
 4. Define [límites de seguridad y confianza](playbook/security/README.md).
 5. Si el contexto lo requiere, establece las restricciones de [Mobile-First Engineering](playbook/mobile-first.md).
-6. Comienza con el [brief del proyecto](plantillas/BRIEF_PROYECTO.md).
-7. Registra decisiones mediante [ADR](plantillas/ADR.md).
-8. Prepara una entrega con el [plan de iteración](plantillas/PLAN_ITERACION.md).
-9. Ejecuta la [auditoría técnica](plantillas/AUDITORIA_TECNICA.md) y el [checklist de despliegue](plantillas/CHECKLIST_DESPLIEGUE.md).
+6. Para interfaces persistentes, evalúa la preferencia por [App Shell Architecture](playbook/app-shell-architecture.md).
+7. Comienza con el [brief del proyecto](plantillas/BRIEF_PROYECTO.md).
+8. Registra decisiones mediante [ADR](plantillas/ADR.md).
+9. Prepara una entrega con el [plan de iteración](plantillas/PLAN_ITERACION.md).
+10. Ejecuta la [auditoría técnica](plantillas/AUDITORIA_TECNICA.md) y el [checklist de despliegue](plantillas/CHECKLIST_DESPLIEGUE.md).
 
 ## Engineering First Manifesto
 
@@ -141,6 +142,7 @@ Consulta [`quality-gates/`](quality-gates/README.md) para ver los criterios inic
 | [Selección de mecanismos](playbook/responsibility-allocation.md) | Algoritmos, automatizaciones y agentes de IA |
 | [Seguridad](playbook/security/README.md) | Zero Trust, secretos, menor privilegio y permisos de agentes |
 | [Mobile-first](playbook/mobile-first.md) | Contexto, arquitectura, rendimiento, accesibilidad y resiliencia móvil |
+| [App Shell Architecture](playbook/app-shell-architecture.md) | Shell persistente, contenido dinámico, enrutado y PWA opcional |
 | [`principles/`](principles/README.md) | Principios que gobiernan las decisiones |
 | [`patterns/`](patterns/README.md) | Prácticas repetibles que han demostrado utilidad |
 | [`quality-gates/`](quality-gates/README.md) | Evidencia necesaria para avanzar con confianza |
