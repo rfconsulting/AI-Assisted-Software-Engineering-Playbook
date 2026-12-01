@@ -9,6 +9,8 @@ El flujo separa responsabilidades sin convertirlas en fases rígidas. Los ciclos
 - [Mobile-First Engineering](mobile-first.md): contexto móvil, restricciones, presupuestos y evidencia de experiencia.
 - [App Shell Architecture](app-shell-architecture.md): shell persistente, workspace dinámico, enrutado y caché PWA opcional.
 
+Prácticas transversales: [invariantes de dominio](domain-invariants.md), [confiabilidad](reliability/README.md) e [ingeniería de contexto](context-engineering.md).
+
 ## Engineering Cycle
 
 **Pregunta:** ¿Estamos construyendo la solución correcta?

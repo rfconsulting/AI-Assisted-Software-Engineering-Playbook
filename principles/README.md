@@ -32,6 +32,14 @@ Cada responsabilidad debe implementarse con el mecanismo más simple y confiable
 
 La arquitectura decide dónde aporta valor la IA y mantiene explícitos sus límites. Consulta [Algoritmos, automatizaciones y agentes](../playbook/responsibility-allocation.md).
 
+## Simplicidad y cambio mínimo
+
+El cambio debe ser el más pequeño que resuelva el comportamiento aprobado. Aplica [simplicidad y cambio mínimo](simplicity-and-minimal-change.md) para evitar abstracciones especulativas, duplicación de conocimiento y complejidad innecesaria.
+
+## Probar antes de implementar
+
+Cuando el comportamiento sea verificable, la prueba debe preceder a la implementación y demostrar el fallo esperado. Consulta el patrón de [desarrollo guiado por pruebas](../patterns/test-driven-development.md).
+
 ## Domain responsibility over technical capability
 
 Un agente representa una responsabilidad del dominio, no una tecnología. Sus límites, permisos y criterios de éxito deben derivarse del proceso que sirve y no de las herramientas que puede utilizar.

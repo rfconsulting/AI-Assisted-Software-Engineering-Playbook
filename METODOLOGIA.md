@@ -252,6 +252,17 @@ existe trazabilidad de la versión.
 **Criterio de salida:** el aprendizaje se convierte en una decisión, una acción
 o un supuesto descartado.
 
+## Protocolos transversales de ejecución
+
+Estas reglas se aplican a las etapas pertinentes según el alcance y el riesgo:
+
+- Para cambios de comportamiento, aplica el [desarrollo guiado por pruebas](patterns/test-driven-development.md): especifica el comportamiento, escribe la prueba, confirma el fallo esperado cuando sea práctico, implementa el mínimo y ejecuta la regresión.
+- Aplica [simplicidad y cambio mínimo](principles/simplicity-and-minimal-change.md): evita abstracciones, dependencias y limpieza no solicitada; elimina complejidad antes de añadirla.
+- Modela [invariantes de dominio](playbook/domain-invariants.md) y revisa [idempotencia y concurrencia](playbook/reliability/idempotency.md) cuando existan estados, reintentos o efectos materiales.
+- Si dos correcciones fallan bajo la misma hipótesis, aplica el [cuestionamiento de premisas](patterns/premise-challenge.md) antes de producir otro parche.
+- Valida comportamiento observable, no detalles internos, salvo que un detalle sea parte explícita del contrato.
+- Conserva contexto y evidencia mediante la [ingeniería de contexto](playbook/context-engineering.md).
+
 ## Definition of Ready
 
 Una iteración está lista cuando:

@@ -120,6 +120,10 @@ La IA no debe:
 - declarar seguridad, corrección o cumplimiento sin evidencia;
 - sustituir la responsabilidad de quien diseña, implementa o aprueba la solución.
 
+## Ejecución de agentes
+
+Cuando un agente implemente cambios, aplica el [Modo de Ingeniería RF](skills/rf-engineering/SKILL.md), conserva el contexto mínimo necesario mediante [ingeniería de contexto](playbook/context-engineering.md) y registra evidencia suficiente para la puerta correspondiente. La calidad técnica se evalúa con [métricas proporcionales](quality-gates/code-quality-metrics.md); no se impone una herramienta única.
+
 ## Quality gates
 
 Cada transición importante debe estar respaldada por evidencia. Como mínimo, el playbook contempla puertas de calidad para:

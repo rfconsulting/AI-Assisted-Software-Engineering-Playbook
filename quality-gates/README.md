@@ -1,5 +1,7 @@
 # Quality Gates
 
+La puerta 4 se interpreta como **Calidad de Ingeniería y Seguridad Preparadas**: además de seguridad, comprueba calidad técnica, pruebas de comportamiento, invariantes, idempotencia y métricas proporcionales cuando el riesgo lo justifica. El detalle operativo está en las [métricas de calidad del código](code-quality-metrics.md).
+
 Una puerta de calidad es una decisión explícita basada en evidencia para permitir o impedir que un cambio avance. No es una ceremonia, una lista completada de memoria ni una aprobación automática.
 
 Las seis puertas agrupan las trece etapas de la [metodología operativa](../METODOLOGIA.md). Un equipo puede añadir controles según su contexto, pero no debe eliminar un gate sin asignar sus riesgos a otro mecanismo verificable.

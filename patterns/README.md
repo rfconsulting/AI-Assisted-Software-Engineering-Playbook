@@ -1,5 +1,7 @@
 # Patterns
 
+Patrones incorporados: [desarrollo guiado por pruebas](test-driven-development.md), [cuestionamiento de premisas](premise-challenge.md) y [refactorización segura](safe-refactoring.md).
+
 Prácticas repetibles para integrar IA sin delegar la responsabilidad de ingeniería.
 
 Patrones iniciales por documentar:
